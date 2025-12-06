@@ -1,0 +1,67 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --orange-primary: #fd5602;
+  --orange-secondary: #ffaf42;
+  --green-primary: #1b8633;
+  --red-hover: #e84c3d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Smooth transitions for all links */
+a {
+  transition: all 0.3s ease;
+}
+
+/* Custom gradient background for buttons */
+.gradient-orange {
+  background: linear-gradient(180deg, #ffaf42 -22.75%, #fd5602 100%);
+}
+
+/* Service box hover effects */
+.service-icon-transition {
+  transition: color 0.3s ease-in-out;
+}
+
